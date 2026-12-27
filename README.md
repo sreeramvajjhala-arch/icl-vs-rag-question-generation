@@ -1,4 +1,4 @@
-# Sarkar Replication — ICL vs RAG vs Hybrid Question Generation
+#  ICL vs RAG vs Hybrid Question Generation
 
 A small, laptop-scale replication of **Maity, Deroy & Sarkar (2025)**, *"Leveraging In-Context Learning and Retrieval-Augmented Generation for Automatic Question Generation in Educational Domains"* ([arXiv:2501.17397](https://arxiv.org/abs/2501.17397)).
 
